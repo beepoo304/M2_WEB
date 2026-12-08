@@ -43,7 +43,7 @@ jobs:
           lftp -u "$FTP_USER","$FTP_PASSWORD" "$FTP_HOST" <<'EOF'
           set ftp:ssl-protect-data true
           set net:max-retries 3
-          mirror -R --delete --all --verbose /tmp/empty-httpdoc httpdoc
+          mirror -R --delete --verbose /tmp/empty-httpdoc httpdoc
           quit
           EOF
 
